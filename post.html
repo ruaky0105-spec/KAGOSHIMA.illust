@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>　KAGOSHIMA </title>
+
+<style>
+
+body{
+    margin:0;
+    background:linear-gradient(
+        to bottom,
+        #eefaff,
+        #ffffff
+    );
+    font-family:sans-serif;
+    overflow-x:hidden;
+}
+
+/* 光の粒 */
+
+.particle{
+    position:fixed;
+    border-radius:50%;
+    pointer-events:none;
+
+    background:rgba(180,230,255,0.7);
+
+    box-shadow:
+    0 0 10px #9ddcff,
+    0 0 20px #9ddcff,
+    0 0 40px #9ddcff;
+
+    animation:float linear infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:
+        translateY(110vh)
+        translateX(0px);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    80%{
+        opacity:1;
+    }
+
+    100%{
+        transform:
+        translateY(-20vh)
+        translateX(100px);
+        opacity:0;
+    }
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+    text-align:center;
+}
+
+h1{
+    color:#5a8ca8;
+    margin-bottom:30px;
+}
+
+.illustration{
+
+    width:80%;
+    max-width:700px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.15);
+}
+
+.description{
+
+    margin-top:40px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.1);
+
+    text-align:left;
+
+    line-height:2;
+}
+
+.back-button{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    padding:12px 25px;
+
+    background:#8fd8ff;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:999px;
+
+    transition:.3s;
+}
+
+.back-button:hover{
+    transform:translateY(-3px);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- 光の粒 -->
+
+<div class="particle" style="left:10%; width:15px; height:15px; animation-duration:18s;"></div>
+<div class="particle" style="left:30%; width:8px; height:8px; animation-duration:15s;"></div>
+<div class="particle" style="left:50%; width:20px; height:20px; animation-duration:22s;"></div>
+<div class="particle" style="left:70%; width:12px; height:12px; animation-duration:19s;"></div>
+<div class="particle" style="left:90%; width:10px; height:10px; animation-duration:25s;"></div>
+
+<div class="container">
+
+<h1>KAGOSHIMA</h1>
+
+<img src=" イラスト/イラスト293.PNG" class="illustration">
+
+<div class="description">
+
+<h2>黄色いポストへ</h2>
+
+<p>
+
+鹿児島にはJR最南端の駅があります。そこには黄色いポストがありなんでも願いが叶うとか。。。ぜひ行ってお願いをしてみてください！！
+
+</p>
+
+</div>
+
+<a href="index.html" class="back-button">
+ホームへ戻る
+</a>
+
+</div>
+
+</body>
+
+</html>
